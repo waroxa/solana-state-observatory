@@ -1,15 +1,5 @@
 [
   {
-    "generatedAt": "2026-09-18T05:13:11Z",
-    "healthScore": 100,
-    "tps": 4545.45,
-    "slotTimeSeconds": 0.2924,
-    "solPriceUsd": 105.6,
-    "tvlUsd": 5906563880.249921,
-    "dexVolume24hUsd": 2553904323.29,
-    "delinquentStakePct": 0.0397
-  },
-  {
     "generatedAt": "2026-09-18T09:46:14Z",
     "healthScore": 100,
     "tps": 4010.62,
@@ -3358,5 +3348,15 @@
     "tvlUsd": 4576196420.5042715,
     "dexVolume24hUsd": 960772451.1400001,
     "delinquentStakePct": 0.0293
+  },
+  {
+    "generatedAt": "2026-11-29T10:21:12Z",
+    "healthScore": 100,
+    "tps": 1252.87,
+    "slotTimeSeconds": 0.213,
+    "solPriceUsd": 69.28,
+    "tvlUsd": 4564111916.176326,
+    "dexVolume24hUsd": 1011052010.7800001,
+    "delinquentStakePct": 0.0317
   }
 ]
