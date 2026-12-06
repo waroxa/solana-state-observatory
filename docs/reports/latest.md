@@ -1,6 +1,6 @@
 # Solana State Observatory — Snapshot
 
-Generated **2026-12-06T13:28:10Z** · mainnet-beta · health score **100/100 (healthy)**
+Generated **2026-12-06T21:29:41Z** · mainnet-beta · health score **100/100 (healthy)**
 
 > This is an automatically generated diagnostic report, not financial advice. A missing source is shown as unavailable rather than silently replaced with stale data.
 
@@ -9,43 +9,43 @@ Generated **2026-12-06T13:28:10Z** · mainnet-beta · health score **100/100 (he
 | Network | Current |
 |---|---:|
 | RPC health | ok |
-| Throughput (sampled) | 1.35K tx/s |
-| Slot time (sampled) | 0.2136 s |
-| Epoch progress | 94.09% |
-| Active validators | 639 |
-| Delinquent stake | 0.0594% |
+| Throughput (sampled) | 1.77K tx/s |
+| Slot time (sampled) | 0.2129 s |
+| Epoch progress | 25.41% |
+| Active validators | 640 |
+| Delinquent stake | 0.0493% |
 
 ## Economic pulse
 
 | Metric | Current | 24h change |
 |---|---:|---:|
-| SOL price | 61.07 USD | 12.45% |
-| DeFi TVL | 4.12B USD | — |
-| Stablecoin supply | 11.77B USD | — |
+| SOL price | 61.80 USD | 8.41% |
+| DeFi TVL | 4.20B USD | — |
+| Stablecoin supply | 11.87B USD | — |
 | DEX volume | 2.23B USD | -5.40% |
-| Protocol fees | 6.79M USD | -21.18% |
+| Protocol fees | 6.81M USD | -21.15% |
 
 ## Anomaly register
 
 | Severity | Metric | Observation | vs rolling baseline |
 |---|---|---:|---:|
-| WARNING | SOL price | 61.07USD | -13.41% |
-| WARNING | TVL | 4.12BUSD | -10.66% |
-| WARNING | DEX volume | 2.23BUSD | +47.61% |
-| WARNING | Delinquent stake | 0.06% | +87.68% |
+| WARNING | SOL price | 61.80USD | -12.30% |
+| WARNING | TVL | 4.20BUSD | -8.75% |
+| WARNING | DEX volume | 2.23BUSD | +47.54% |
+| WARNING | Delinquent stake | 0.05% | +55.77% |
 
 ## Validator concentration lens
 
 | Vote account | Activated stake | Commission |
 |---|---:|---:|
-| `he1iusun…PauBtk` | 16.35M SOL | 0% |
-| `CcaHc2L4…BzoTN1` | 16.11M SOL | 7% |
+| `he1iusun…PauBtk` | 16.27M SOL | 0% |
+| `CcaHc2L4…BzoTN1` | 16.12M SOL | 7% |
 | `3N7s9zXM…eWiD5g` | 11.31M SOL | 0% |
 | `8GbwASqd…GJF8iD` | 10.15M SOL | 0% |
-| `51JBzSTU…zgUNAm` | 10.00M SOL | 10% |
+| `51JBzSTU…zgUNAm` | 10.03M SOL | 10% |
 | `26pV97Ce…c53dJx` | 9.02M SOL | 7% |
-| `CatzoSMU…gZDiqb` | 8.86M SOL | 5% |
-| `9QU2QSxh…aM29mF` | 7.92M SOL | 7% |
+| `CatzoSMU…gZDiqb` | 8.85M SOL | 5% |
+| `9QU2QSxh…aM29mF` | 7.93M SOL | 7% |
 
 ## Source coverage
 
