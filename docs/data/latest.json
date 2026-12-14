@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-13T23:08:08Z",
+  "generatedAt": "2026-12-14T10:43:38Z",
   "network": "mainnet-beta",
   "health": {
     "score": 100,
@@ -31,128 +31,128 @@
   "metrics": {
     "network": {
       "rpcHealth": "ok",
-      "slot": 481186516,
-      "blockHeight": 459193553,
-      "epoch": 1113,
-      "epochProgressPct": 85.77,
-      "tps": 1569.29,
-      "nonVoteTps": 1569.29,
-      "slotTimeSeconds": 0.2145,
+      "slot": 481380198,
+      "blockHeight": 459383890,
+      "epoch": 1114,
+      "epochProgressPct": 30.6,
+      "tps": 1316.01,
+      "nonVoteTps": 1316.01,
+      "slotTimeSeconds": 0.2156,
       "sampleWindowSeconds": 720.0
     },
     "validators": {
-      "active": 638,
-      "delinquent": 44,
-      "activeStakeSol": 414256622.55,
-      "delinquentStakeSol": 376205.51,
-      "delinquentStakePct": 0.0907,
+      "active": 636,
+      "delinquent": 46,
+      "activeStakeSol": 414097327.73,
+      "delinquentStakeSol": 493485.17,
+      "delinquentStakePct": 0.119,
       "topByStake": [
         {
           "votePubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
           "nodePubkey": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-          "activatedStakeSol": 16370082.62,
+          "activatedStakeSol": 16457490.1,
           "commissionPct": 0,
-          "lastVote": 481186516
+          "lastVote": 481380199
         },
         {
           "votePubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
           "nodePubkey": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
-          "activatedStakeSol": 16344582.41,
+          "activatedStakeSol": 16351296.55,
           "commissionPct": 7,
-          "lastVote": 481186516
+          "lastVote": 481380199
         },
         {
           "votePubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
           "nodePubkey": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-          "activatedStakeSol": 11392761.93,
+          "activatedStakeSol": 11114373.68,
           "commissionPct": 0,
-          "lastVote": 481186516
+          "lastVote": 481380199
         },
         {
           "votePubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
           "nodePubkey": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-          "activatedStakeSol": 10265394.07,
+          "activatedStakeSol": 10289150.44,
           "commissionPct": 10,
-          "lastVote": 481186516
+          "lastVote": 481380199
         },
         {
           "votePubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
           "nodePubkey": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-          "activatedStakeSol": 9970398.79,
+          "activatedStakeSol": 9972248.16,
           "commissionPct": 0,
-          "lastVote": 481186516
+          "lastVote": 481380199
         },
         {
           "votePubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
           "nodePubkey": "E8fRwe9kbkZLYVMq218BAD5fuTqQQe2ukr97cDSwbNTE",
-          "activatedStakeSol": 8975460.34,
+          "activatedStakeSol": 8979716.46,
           "commissionPct": 7,
-          "lastVote": 481186516
+          "lastVote": 481380199
         },
         {
           "votePubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
           "nodePubkey": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-          "activatedStakeSol": 8932296.89,
+          "activatedStakeSol": 8868351.66,
           "commissionPct": 5,
-          "lastVote": 481186516
+          "lastVote": 481380199
         },
         {
           "votePubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
           "nodePubkey": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
-          "activatedStakeSol": 7971463.11,
+          "activatedStakeSol": 8055888.65,
           "commissionPct": 7,
-          "lastVote": 481186516
+          "lastVote": 481380199
         }
       ]
     },
     "economics": {
-      "solPriceUsd": 57.74,
-      "solPriceChange24hPct": 0.4912450601284448,
-      "solPriceUpdatedAt": "2026-12-13T23:07:13Z",
-      "tvlUsd": 4044929602.942901,
-      "stablecoinSupplyUsd": 12886894572.356405,
-      "dexVolume24hUsd": 684138301.38,
-      "dexVolumeChange1dPct": -38.24,
-      "fees24hUsd": 7802955.18,
-      "feesChange1dPct": -14.78,
-      "circulatingSupplySol": 594326788.17,
-      "totalSupplySol": 639194495.6
+      "solPriceUsd": 57.33,
+      "solPriceChange24hPct": -0.3876374311691577,
+      "solPriceUpdatedAt": "2026-12-14T10:43:13Z",
+      "tvlUsd": 4034338815.4552083,
+      "stablecoinSupplyUsd": 12972451927.921207,
+      "dexVolume24hUsd": 670570749.58,
+      "dexVolumeChange1dPct": -1.98,
+      "fees24hUsd": 5067787.499999999,
+      "feesChange1dPct": 1.57,
+      "circulatingSupplySol": 594382024.57,
+      "totalSupplySol": 639255206.12
     }
   },
   "anomalies": [
     {
       "metric": "SOL price",
       "severity": "critical",
-      "value": 57.74,
-      "baseline": 69.23,
-      "deltaPct": -16.6,
+      "value": 57.33,
+      "baseline": 68.435,
+      "deltaPct": -16.23,
       "unit": "USD",
       "method": "rolling median (up to 48 observations)"
     },
     {
       "metric": "TVL",
       "severity": "warning",
-      "value": 4044929602.9429,
-      "baseline": 4542204225.5832,
-      "deltaPct": -10.95,
+      "value": 4034338815.4552,
+      "baseline": 4515821442.3285,
+      "deltaPct": -10.66,
       "unit": "USD",
       "method": "rolling median (up to 48 observations)"
     },
     {
       "metric": "DEX volume",
       "severity": "warning",
-      "value": 684138301.38,
-      "baseline": 1250223710.02,
-      "deltaPct": -45.28,
+      "value": 670570749.58,
+      "baseline": 1216306487.81,
+      "deltaPct": -44.87,
       "unit": "USD",
       "method": "rolling median (up to 48 observations)"
     },
     {
       "metric": "Delinquent stake",
       "severity": "warning",
-      "value": 0.0907,
-      "baseline": 0.0494,
-      "deltaPct": 83.6,
+      "value": 0.119,
+      "baseline": 0.0508,
+      "deltaPct": 134.02,
       "unit": "%",
       "method": "rolling median (up to 48 observations)"
     }
@@ -197,5 +197,5 @@
     "anomalies": "Current observation compared with the rolling median of up to 48 prior snapshots, plus explicit validator safety thresholds.",
     "healthScore": "Availability, slot performance, validator participation, and source coverage; diagnostic, not a protocol guarantee."
   },
-  "collectorDurationSeconds": 7.157
+  "collectorDurationSeconds": 9.282
 }
