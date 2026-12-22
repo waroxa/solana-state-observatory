@@ -1,6 +1,6 @@
 # Solana State Observatory — Snapshot
 
-Generated **2026-12-22T14:58:44Z** · mainnet-beta · health score **100/100 (healthy)**
+Generated **2026-12-22T20:50:56Z** · mainnet-beta · health score **100/100 (healthy)**
 
 > This is an automatically generated diagnostic report, not financial advice. A missing source is shown as unavailable rather than silently replaced with stale data.
 
@@ -9,19 +9,19 @@ Generated **2026-12-22T14:58:44Z** · mainnet-beta · health score **100/100 (he
 | Network | Current |
 |---|---:|
 | RPC health | ok |
-| Throughput (sampled) | 2.18K tx/s |
-| Slot time (sampled) | 0.2193 s |
-| Epoch progress | 85.54% |
-| Active validators | 639 |
-| Delinquent stake | 0.0680% |
+| Throughput (sampled) | 2.62K tx/s |
+| Slot time (sampled) | 0.2169 s |
+| Epoch progress | 8.08% |
+| Active validators | 640 |
+| Delinquent stake | 0.0484% |
 
 ## Economic pulse
 
 | Metric | Current | 24h change |
 |---|---:|---:|
-| SOL price | 57.45 USD | -0.26% |
-| DeFi TVL | 3.95B USD | — |
-| Stablecoin supply | 12.41B USD | — |
+| SOL price | 59.29 USD | 4.19% |
+| DeFi TVL | 3.96B USD | — |
+| Stablecoin supply | 12.42B USD | — |
 | DEX volume | 956.14M USD | 11.12% |
 | Protocol fees | 5.64M USD | 8.03% |
 
@@ -35,14 +35,14 @@ Generated **2026-12-22T14:58:44Z** · mainnet-beta · health score **100/100 (he
 
 | Vote account | Activated stake | Commission |
 |---|---:|---:|
-| `CcaHc2L4…BzoTN1` | 16.71M SOL | 7% |
-| `he1iusun…PauBtk` | 16.29M SOL | 0% |
+| `CcaHc2L4…BzoTN1` | 16.72M SOL | 7% |
+| `he1iusun…PauBtk` | 16.30M SOL | 0% |
 | `3N7s9zXM…eWiD5g` | 11.07M SOL | 0% |
-| `51JBzSTU…zgUNAm` | 10.43M SOL | 10% |
-| `8GbwASqd…GJF8iD` | 9.99M SOL | 0% |
-| `26pV97Ce…c53dJx` | 9.24M SOL | 7% |
-| `CatzoSMU…gZDiqb` | 8.93M SOL | 5% |
-| `9QU2QSxh…aM29mF` | 8.10M SOL | 7% |
+| `51JBzSTU…zgUNAm` | 10.44M SOL | 10% |
+| `8GbwASqd…GJF8iD` | 9.88M SOL | 0% |
+| `26pV97Ce…c53dJx` | 9.26M SOL | 7% |
+| `CatzoSMU…gZDiqb` | 8.92M SOL | 5% |
+| `9QU2QSxh…aM29mF` | 8.11M SOL | 7% |
 
 ## Source coverage
 
