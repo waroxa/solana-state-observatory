@@ -1,6 +1,6 @@
 # Solana State Observatory — Snapshot
 
-Generated **2026-12-26T22:46:52Z** · mainnet-beta · health score **100/100 (healthy)**
+Generated **2026-12-27T01:57:23Z** · mainnet-beta · health score **100/100 (healthy)**
 
 > This is an automatically generated diagnostic report, not financial advice. A missing source is shown as unavailable rather than silently replaced with stale data.
 
@@ -9,27 +9,27 @@ Generated **2026-12-26T22:46:52Z** · mainnet-beta · health score **100/100 (he
 | Network | Current |
 |---|---:|
 | RPC health | ok |
-| Throughput (sampled) | 2.02K tx/s |
-| Slot time (sampled) | 0.2160 s |
-| Epoch progress | 85.33% |
-| Active validators | 637 |
-| Delinquent stake | 0.0683% |
+| Throughput (sampled) | 2.24K tx/s |
+| Slot time (sampled) | 0.2172 s |
+| Epoch progress | 97.59% |
+| Active validators | 636 |
+| Delinquent stake | 0.1557% |
 
 ## Economic pulse
 
 | Metric | Current | 24h change |
 |---|---:|---:|
-| SOL price | 59.81 USD | -2.53% |
-| DeFi TVL | 4.10B USD | — |
-| Stablecoin supply | 12.38B USD | — |
-| DEX volume | 1.25B USD | -11.98% |
-| Protocol fees | 4.58M USD | -15.16% |
+| SOL price | 59.80 USD | -2.61% |
+| DeFi TVL | 4.08B USD | — |
+| Stablecoin supply | 12.37B USD | — |
+| DEX volume | 1.04B USD | -16.65% |
+| Protocol fees | 4.79M USD | 5.93% |
 
 ## Anomaly register
 
 | Severity | Metric | Observation | vs rolling baseline |
 |---|---|---:|---:|
-| — | No anomaly detected | — | — |
+| CRITICAL | Delinquent stake | 0.16% | +179.03% |
 
 ## Validator concentration lens
 
