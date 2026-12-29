@@ -1,6 +1,6 @@
 # Solana State Observatory — Snapshot
 
-Generated **2026-12-29T01:52:29Z** · mainnet-beta · health score **100/100 (healthy)**
+Generated **2026-12-29T09:32:19Z** · mainnet-beta · health score **100/100 (healthy)**
 
 > This is an automatically generated diagnostic report, not financial advice. A missing source is shown as unavailable rather than silently replaced with stale data.
 
@@ -9,21 +9,21 @@ Generated **2026-12-29T01:52:29Z** · mainnet-beta · health score **100/100 (he
 | Network | Current |
 |---|---:|
 | RPC health | ok |
-| Throughput (sampled) | 2.11K tx/s |
-| Slot time (sampled) | 0.2166 s |
-| Epoch progress | 82.20% |
-| Active validators | 639 |
-| Delinquent stake | 0.0099% |
+| Throughput (sampled) | 1.51K tx/s |
+| Slot time (sampled) | 0.2186 s |
+| Epoch progress | 11.66% |
+| Active validators | 637 |
+| Delinquent stake | 0.0118% |
 
 ## Economic pulse
 
 | Metric | Current | 24h change |
 |---|---:|---:|
-| SOL price | 59.98 USD | 1.18% |
-| DeFi TVL | 4.08B USD | — |
-| Stablecoin supply | 12.34B USD | — |
-| DEX volume | 1.09B USD | 34.76% |
-| Protocol fees | 5.68M USD | 12.56% |
+| SOL price | 59.93 USD | 1.92% |
+| DeFi TVL | 4.09B USD | — |
+| Stablecoin supply | 12.28B USD | — |
+| DEX volume | 1.09B USD | 34.77% |
+| Protocol fees | 5.83M USD | 15.65% |
 
 ## Anomaly register
 
@@ -36,13 +36,13 @@ Generated **2026-12-29T01:52:29Z** · mainnet-beta · health score **100/100 (he
 | Vote account | Activated stake | Commission |
 |---|---:|---:|
 | `CcaHc2L4…BzoTN1` | 17.23M SOL | 7% |
-| `he1iusun…PauBtk` | 16.30M SOL | 0% |
-| `3N7s9zXM…eWiD5g` | 11.35M SOL | 0% |
-| `51JBzSTU…zgUNAm` | 10.45M SOL | 10% |
+| `he1iusun…PauBtk` | 16.29M SOL | 0% |
+| `3N7s9zXM…eWiD5g` | 11.61M SOL | 0% |
+| `51JBzSTU…zgUNAm` | 10.51M SOL | 10% |
 | `8GbwASqd…GJF8iD` | 9.89M SOL | 0% |
 | `26pV97Ce…c53dJx` | 9.17M SOL | 7% |
-| `CatzoSMU…gZDiqb` | 8.97M SOL | 5% |
-| `9QU2QSxh…aM29mF` | 8.16M SOL | 7% |
+| `CatzoSMU…gZDiqb` | 9.05M SOL | 5% |
+| `9QU2QSxh…aM29mF` | 8.17M SOL | 7% |
 
 ## Source coverage
 
