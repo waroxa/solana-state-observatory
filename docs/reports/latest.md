@@ -1,6 +1,6 @@
 # Solana State Observatory — Snapshot
 
-Generated **2026-12-31T06:18:02Z** · mainnet-beta · health score **100/100 (healthy)**
+Generated **2026-12-31T14:54:15Z** · mainnet-beta · health score **100/100 (healthy)**
 
 > This is an automatically generated diagnostic report, not financial advice. A missing source is shown as unavailable rather than silently replaced with stale data.
 
@@ -9,21 +9,21 @@ Generated **2026-12-31T06:18:02Z** · mainnet-beta · health score **100/100 (he
 | Network | Current |
 |---|---:|
 | RPC health | ok |
-| Throughput (sampled) | 1.94K tx/s |
-| Slot time (sampled) | 0.2152 s |
-| Epoch progress | 84.00% |
-| Active validators | 637 |
-| Delinquent stake | 0.0383% |
+| Throughput (sampled) | 3.02K tx/s |
+| Slot time (sampled) | 0.2169 s |
+| Epoch progress | 17.18% |
+| Active validators | 636 |
+| Delinquent stake | 0.0344% |
 
 ## Economic pulse
 
 | Metric | Current | 24h change |
 |---|---:|---:|
-| SOL price | 61.31 USD | 1.80% |
-| DeFi TVL | 3.95B USD | — |
-| Stablecoin supply | 11.97B USD | — |
-| DEX volume | 1.17B USD | 3.06% |
-| Protocol fees | 6.19M USD | -1.64% |
+| SOL price | 61.61 USD | 1.82% |
+| DeFi TVL | 3.97B USD | — |
+| Stablecoin supply | 12.00B USD | — |
+| DEX volume | 1.25B USD | 9.65% |
+| Protocol fees | 6.17M USD | -2.08% |
 
 ## Anomaly register
 
@@ -35,14 +35,14 @@ Generated **2026-12-31T06:18:02Z** · mainnet-beta · health score **100/100 (he
 
 | Vote account | Activated stake | Commission |
 |---|---:|---:|
-| `CcaHc2L4…BzoTN1` | 17.26M SOL | 7% |
-| `he1iusun…PauBtk` | 16.30M SOL | 0% |
-| `3N7s9zXM…eWiD5g` | 11.62M SOL | 0% |
-| `51JBzSTU…zgUNAm` | 10.51M SOL | 10% |
+| `CcaHc2L4…BzoTN1` | 17.30M SOL | 7% |
+| `he1iusun…PauBtk` | 16.16M SOL | 0% |
+| `3N7s9zXM…eWiD5g` | 11.53M SOL | 0% |
+| `51JBzSTU…zgUNAm` | 10.44M SOL | 10% |
 | `8GbwASqd…GJF8iD` | 9.89M SOL | 0% |
-| `26pV97Ce…c53dJx` | 9.18M SOL | 7% |
+| `26pV97Ce…c53dJx` | 9.21M SOL | 7% |
 | `CatzoSMU…gZDiqb` | 8.91M SOL | 5% |
-| `9QU2QSxh…aM29mF` | 8.17M SOL | 7% |
+| `9QU2QSxh…aM29mF` | 8.20M SOL | 7% |
 
 ## Source coverage
 
